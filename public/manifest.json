@@ -1,0 +1,16 @@
+{
+  "name": "Techgajana IT Support",
+  "short_name": "Techgajana IT",
+  "description": "Business IT Support: Custom Software Development, Management Suite, KOT System, Office IT Setup, NAS Local Storage Server & CCTV Installation.",
+  "start_url": "/ITSupport",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#c8a15b",
+  "icons": [
+    {
+      "src": "/tg logo.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
